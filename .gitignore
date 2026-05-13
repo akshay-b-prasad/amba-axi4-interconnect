@@ -1,0 +1,42 @@
+# Simulation outputs
+sim_out
+*.vcd
+*.vvp
+sim.log
+
+# ModelSim / Questa
+work/
+*.wlf
+*.vstf
+transcript
+
+# Cadence Xcelium
+xrun.log
+xrun.shm/
+*.shm
+
+# Xilinx Vivado
+*.jou
+*.log
+*.pb
+*.str
+*.dcp
+*.bit
+xsim.dir/
+.Xil/
+vivado_*.backup.jou
+
+# Synopsys
+*.syn
+*.svf
+alib-52/
+INCA_libs/
+
+# Editor backup files
+*~
+*.swp
+*.orig
+.vscode/
+
+# Claude Code local settings
+.claude/
